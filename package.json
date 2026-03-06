@@ -1,0 +1,10 @@
+{
+  "name": "@artale/pi-deps",
+  "version": "1.0.0",
+  "description": "Dependency health scanner. Outdated, heavy, licenses, dupes, tree.",
+  "keywords": ["pi-package", "pi-extension", "dependencies", "audit", "outdated", "licenses"],
+  "license": "MIT",
+  "author": "artale",
+  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-deps.git" },
+  "extensions": ["extensions/pi-deps.ts"]
+}
