@@ -140,7 +140,7 @@ function findDupes(): Record<string, string[]> {
 export default function piDeps(pi: ExtensionAPI) {
   pi.registerCommand("deps", {
     description: "Dependency health. /deps [tree|outdated|heavy|why <pkg>|licenses|dupes]",
-    execute: async (ctx, args) => {
+    handler: async (args, ctx) => {
       const parts = args.trim().split(/\s+/);
       const sub = parts[0]?.toLowerCase() || "report";
       const pkgPath = resolve("package.json");
