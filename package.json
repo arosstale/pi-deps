@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-deps",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Dependency health scanner. Outdated, heavy, licenses, dupes, tree.",
   "keywords": [
     "pi-package",
@@ -14,8 +14,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-deps"
+    "url": "git+https://github.com/arosstale/pi-deps.git"
   },
   "extensions": [
     "extensions/pi-deps.ts"
@@ -29,9 +28,9 @@
       "./extensions/pi-deps.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-deps",
+  "homepage": "https://github.com/arosstale/pi-deps#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-deps/issues"
   },
   "publishConfig": {
     "access": "public"
